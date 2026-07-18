@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+
+# Media (don't commit recordings)
+*.mkv
+*.mp4
+*.avi
+*.mov
+
+# Generated docs
+memo_project_doc.docx
+
+# Local env
+config/database.php.local

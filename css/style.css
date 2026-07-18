@@ -1,0 +1,407 @@
+/* style.css - 个人备忘录管理系统样式 */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ---------- 标题 ---------- */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 28px;
+    color: #409eff;
+}
+
+/* ---------- 表单区域 ---------- */
+.form-section {
+    background: #fff;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.form-section h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+    color: #303133;
+}
+
+.form-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 12px;
+}
+
+.form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 14px;
+    color: #606266;
+    margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 8px 12px;
+    border: 1px solid #dcdfe6;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #409eff;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+/* ---------- 按钮通用样式 ---------- */
+.btn {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn-primary {
+    background-color: #409eff;
+    color: #fff;
+}
+
+.btn-default {
+    background-color: #e4e7ed;
+    color: #606266;
+}
+
+.btn-danger {
+    background-color: #f56c6c;
+    color: #fff;
+}
+
+.btn-success {
+    background-color: #67c23a;
+    color: #fff;
+}
+
+/* ---------- 搜索区域 ---------- */
+.search-section {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.search-section input,
+.search-section select {
+    padding: 8px 12px;
+    border: 1px solid #dcdfe6;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.search-section input {
+    flex: 1;
+}
+
+/* ---------- 备忘录卡片 ---------- */
+.memo-card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.2s;
+}
+
+.memo-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.memo-card.status-done {
+    opacity: 0.7;
+}
+
+.memo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.memo-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #303133;
+}
+
+.memo-category {
+    font-size: 12px;
+    background: #ecf5ff;
+    color: #409eff;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+.memo-body {
+    font-size: 14px;
+    color: #606266;
+    margin-bottom: 8px;
+    white-space: pre-wrap;
+    word-break: break-all;
+}
+
+.memo-meta {
+    display: flex;
+    gap: 16px;
+    font-size: 12px;
+    color: #909399;
+    margin-bottom: 10px;
+}
+
+.status-pending {
+    color: #e6a23c;
+    font-weight: 600;
+}
+
+.status-done {
+    color: #67c23a;
+    font-weight: 600;
+}
+
+.memo-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.memo-actions button {
+    padding: 4px 12px;
+    font-size: 12px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background-color: #409eff;
+    color: #fff;
+}
+
+.btn-toggle-status {
+    background-color: #67c23a;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #f56c6c;
+    color: #fff;
+}
+
+/* ---------- 空状态提示 ---------- */
+.empty-tip {
+    text-align: center;
+    color: #909399;
+    padding: 60px 0;
+    font-size: 16px;
+}
+
+/* ---------- 分页 ---------- */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.page-btn {
+    padding: 6px 12px;
+    border: 1px solid #dcdfe6;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.page-btn:hover:not(.disabled):not(.active) {
+    color: #409eff;
+    border-color: #409eff;
+}
+
+.page-btn.active {
+    background-color: #409eff;
+    color: #fff;
+    border-color: #409eff;
+}
+
+.page-btn.disabled {
+    color: #c0c4cc;
+    cursor: not-allowed;
+}
+
+.page-ellipsis {
+    color: #909399;
+    padding: 0 4px;
+}
+
+/* ═══════════════════════════════════════════
+   响应式适配
+   ═══════════════════════════════════════════ */
+
+/* ── 平板横屏（≤ 768px）────────────────── */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .form-section {
+        padding: 16px;
+    }
+
+    /* 表单行改为上下堆叠 */
+    .form-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* 搜索栏垂直排列 */
+    .search-section {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-section input,
+    .search-section select {
+        width: 100%;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+}
+
+/* ── 手机（≤ 480px）────────────────────── */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    .header {
+        margin-bottom: 20px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .form-section h2 {
+        font-size: 16px;
+    }
+
+    .form-section {
+        padding: 14px;
+    }
+
+    .form-group label {
+        font-size: 13px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 15px;   /* 移动端稍大，方便触控 */
+    }
+
+    /* 按钮在小屏等宽 */
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+
+    /* 搜索保持上下堆叠 */
+    .search-section {
+        flex-direction: column;
+    }
+
+    /* 备忘录卡片 */
+    .memo-card {
+        padding: 12px 14px;
+    }
+
+    .memo-title {
+        font-size: 15px;
+    }
+
+    .memo-body {
+        font-size: 13px;
+    }
+
+    /* 元信息：时间、分类、状态垂直排列 */
+    .memo-meta {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    /* 操作按钮：垂直堆叠，宽度占满 */
+    .memo-actions {
+        flex-direction: column;
+    }
+
+    .memo-actions button {
+        width: 100%;
+        padding: 6px 0;
+        font-size: 13px;
+    }
+
+    /* 分页按钮缩小 */
+    .page-btn {
+        padding: 5px 10px;
+        font-size: 13px;
+    }
+}
